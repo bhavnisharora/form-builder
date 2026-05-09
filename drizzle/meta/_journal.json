@@ -1,0 +1,13 @@
+{
+  "version": "6",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1778344889704,
+      "tag": "0000_third_scorpion",
+      "breakpoints": true
+    }
+  ]
+}
